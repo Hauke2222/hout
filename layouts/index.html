@@ -4,8 +4,8 @@
     <div class="grid-container">
       {{ with .Site.GetPage "houtsnijwerk" }}
         {{ range .Resources.ByType "image" }}
-          {{ $img := .Fit "300x300" }}
-          {{ $largeImg := .Fit "850x850" }}
+          {{ $img := .Fit "300x300 q90"}}
+          {{ $largeImg := .Fit "850x850 q100"}}
           <figure>
             <a href="{{ $largeImg.RelPermalink }}">
               <img src="{{ $img.RelPermalink }}"
